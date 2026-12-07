@@ -207,7 +207,7 @@ class JobRequestHandler(SimpleHTTPRequestHandler):
 def main():
     """Start the multi-threaded job-feed HTTP server."""
     server = ThreadingHTTPServer((HOST, PORT), JobRequestHandler)
-    print(f"Launchpad website and API listening on {HOST}:{PORT}")
+    print(f"Beep Launchpad website and API listening on {HOST}:{PORT}")
     print(f"Open http://127.0.0.1:{PORT}/ on this machine")
     try:
         server.serve_forever()

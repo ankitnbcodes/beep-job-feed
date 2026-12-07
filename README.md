@@ -1,4 +1,4 @@
-# Launchpad — Beep Engineering Task
+# Beep Launchpad — Engineering Task
 
 A mobile-first fresher job board with search, city filters, job detail pages, a demo application form, and a Python HTTP API.
 
