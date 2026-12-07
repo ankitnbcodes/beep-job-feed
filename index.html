@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Discover fresher-friendly job opportunities.">
+  <title>Launchpad — Find your next role</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="brand" href="./"><span class="brand-mark">↗</span>launchpad</a>
+      <span class="top-note">A clearer start to your career</span>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="shell">
+      <div class="eyebrow">Your next chapter starts here</div>
+      <h1>Find a role.<br>Make your move.</h1>
+      <p>Explore fresher-friendly opportunities. Search by role or company, narrow the list by city, and take the next step.</p>
+    </div>
+  </section>
+  <main class="shell overlap">
+    <section class="filters" aria-label="Job filters">
+      <div class="field">
+        <label for="search">Search roles or companies</label>
+        <input id="search" type="search" placeholder="e.g. frontend developer, analyst..." autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="city">Location</label>
+        <select id="city">
+          <option value="">All cities</option>
+        </select>
+      </div>
+    </section>
+    <div class="toolbar">
+      <h2>Fresher opportunities</h2>
+      <span class="count" id="count" aria-live="polite">Loading jobs…</span>
+    </div>
+    <section class="grid" id="jobs" aria-live="polite">
+      <div class="state"><strong>Loading opportunities</strong>Getting the latest job feed…</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell">Launchpad · Job data provided with the Beep engineering task</div>
+  </footer>
+  <script src="./feed-utils.js"></script>
+  <script src="./jobs.js"></script>
+</body>
+</html>

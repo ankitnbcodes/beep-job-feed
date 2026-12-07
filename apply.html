@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Apply — Launchpad</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="brand" href="./"><span class="brand-mark">↗</span>launchpad</a>
+      <a class="top-note" id="back-link" href="./">← Back to job</a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="eyebrow">Application</div>
+    <h1 class="page-title">Take the next step.</h1>
+    <p class="muted" id="job-summary">Loading job…</p>
+    <section class="panel panel-spaced">
+      <div id="form-area">
+        <form id="application-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="full_name">Full name *</label>
+              <input id="full_name" name="full_name" autocomplete="name" required maxlength="100">
+            </div>
+            <div class="field">
+              <label for="email">Email address *</label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+            </div>
+            <div class="field">
+              <label for="phone">Phone number *</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9+() .-]{8,20}" title="Enter a valid phone number" maxlength="20">
+            </div>
+            <div class="field">
+              <label for="resume_url">Resume link</label>
+              <input id="resume_url" name="resume_url" type="url" placeholder="https://drive.google.com/..." maxlength="500">
+            </div>
+            <div class="field full">
+              <label for="cover_note">Short introduction</label>
+              <textarea id="cover_note" name="cover_note" maxlength="1500" placeholder="Tell us briefly why you're interested in this role..."></textarea>
+              <span class="hint">Maximum 1,500 characters. Do not include sensitive personal information.</span>
+            </div>
+          </div>
+          <p class="hint">Demo application: your details are sent to the local task server for testing only. They are not delivered to the employer.</p>
+          <div class="form-actions">
+            <button class="btn" id="submit-button" type="submit">Submit application</button>
+            <a class="btn secondary" id="cancel-link" href="./">Cancel</a>
+          </div>
+          <p class="hint" id="form-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell">Launchpad · Demo application flow</div>
+  </footer>
+  <script src="./feed-utils.js"></script>
+  <script src="./apply.js"></script>
+</body>
+</html>

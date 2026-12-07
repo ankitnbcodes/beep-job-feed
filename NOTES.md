@@ -1,0 +1,9 @@
+- Broke: min_years() picked the last number instead of the lowest, and normalize_city()/dedupe() were case-sensitive.
+- Broke (frontend): double-escaped regexes in jobs.js hid 72 numeric-range jobs and created duplicate lowercase cities.
+- Changed: fixed min_years() (int for whole numbers), normalize_city() aliases, and case-insensitive dedupe() in jobfeed/feed.py.
+- Changed: added search(jobs, city=None, role_contains=None, fresher_only=True) and newest-first GET /jobs + GET /jobs/{id} + POST /applications in app.py.
+- Changed: blocked private files (such as data/applications.json) from static GET/HEAD and added a thread lock for application writes.
+- Changed: built mobile-first index.html, job.html, and apply.html using shared feed-utils.js that stays aligned with backend dedupe ordering.
+- Threw away: kept all 325 rows in data/jobs.json, kept starter tests untouched, and added zero third-party runtime dependencies.
+- Limits: detail pages show general role summaries (dataset lacks descriptions) and demo applications save locally only, not to employers.
+- Limits: static-only hosting (Vercel/GitHub Pages) serves the feed and job details, while POST /applications requires running app.py.
